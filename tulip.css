@@ -1,0 +1,170 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: linear-gradient(135deg, #e3f6fc 0%, #b2f7ef 100%);
+  margin: 0;
+  color: #222;
+}
+
+/* Cabecera */
+header {
+  text-align: center;
+  padding: 2rem 1rem 1rem 1rem;
+  background: rgba(178, 247, 239, 0.3);
+  border-bottom: 2px solid #b2f7ef;
+}
+
+h1 {
+  font-size: 2.3rem;
+  margin-bottom: 0.5rem;
+  color: #0093c4;
+  letter-spacing: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+}
+h1::before {
+  content: "🩺";
+  font-size: 2.1rem;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: #0093c4;
+  font-weight: 700;
+  transition: color 0.2s;
+}
+nav a:hover {
+  color: #222;
+}
+
+/* Secciones */
+main {
+  max-width: 600px;
+  margin: 2rem auto;
+  background: #f7fcfc;
+  border-radius: 1rem;
+  box-shadow: 0 4px 24px rgba(0, 147, 196, 0.08);
+  padding: 2rem;
+}
+
+section {
+  background: rgba(45, 58, 110, 0.4);
+  border-radius: 18px;
+  padding: 30px 20px;
+  box-shadow: 0 2px 16px rgba(209, 107, 165, 0.15);
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #0093c4;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+h2::after {
+  content: "💊";
+  font-size: 1.5rem;
+}
+
+p {
+  margin-bottom: 16px;
+  font-size: 1.1em;
+}
+
+/* Mensaje especial */
+.sept21-message {
+  background: #e3f6fc;
+  border-left: 5px solid #0093c4;
+  padding: 1.2rem 1rem;
+  margin-top: 1.5rem;
+  border-radius: 0.5rem;
+  font-size: 1.1rem;
+  color: #444;
+  position: relative;
+}
+.sept21-message::before {
+  content: "🩹";
+  position: absolute;
+  left: -2.2rem;
+  top: 1rem;
+  font-size: 2rem;
+  opacity: 0.7;
+}
+
+/* Imagen */
+img {
+  display: block;
+  margin: 1.5rem auto;
+  max-width: 220px;
+  border-radius: 1rem;
+  box-shadow: 0 2px 12px rgba(0, 147, 196, 0.15);
+  border: 3px solid #b2f7ef;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1.5rem 0;
+  background: #b2f7ef;
+  color: #222;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+  margin-top: 2rem;
+}
+
+
+.floral-images {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+.flower-img {
+  border-radius: 1rem;
+  box-shadow: 0 2px 12px rgba(225, 183, 0, 0.15);
+  border: 2px solid #ffe066;
+  background: #fffbe6;
+}
+.med-img {
+  max-width: 100px;
+  border-radius: 1rem;
+  box-shadow: 0 2px 12px rgba(0, 147, 196, 0.15);
+  border: 2px solid #b2f7ef;
+  background: #e3f6fc;
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+  section {
+    padding: 18px 8px;
+  }
+  img {
+    width: 140px;
+  }
+  .flower-deco {
+    width: 40px;
+    height: 40px;
+  }
+}
